@@ -1,0 +1,24 @@
+{
+  "audio_samples": 11625600,
+  "audio_channels": 2,
+  "sample_rate": 48000,
+  "packed_pages": 5,
+  "model": {
+    "frames": 7266,
+    "cameras": 23,
+    "keys": 152,
+    "onsets": 1798,
+    "by_division": {
+      "Manual_II": 910,
+      "Manual_I": 709,
+      "Pedal": 179
+    },
+    "hinge_checks": 1104432,
+    "max_action_error_frames": 0.0002440312500766595,
+    "max_travel_error_mm": 0.06896517841600058,
+    "max_held_error": 0.0,
+    "max_lens_error_mm": 4.999999703159119e-08,
+    "held_key_frames": 16843,
+    "animated_keys": 77
+  }
+}

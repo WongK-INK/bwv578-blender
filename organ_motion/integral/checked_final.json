@@ -1,0 +1,33 @@
+{
+  "audio_samples": 11625600,
+  "audio_channels": 2,
+  "sample_rate": 48000,
+  "packed_pages": 5,
+  "model": {
+    "frames": 7266,
+    "cameras": 23,
+    "keys": 152,
+    "onsets": 1798,
+    "by_division": {
+      "Manual_II": 910,
+      "Manual_I": 709,
+      "Pedal": 179
+    },
+    "hinge_checks": 1104432,
+    "max_action_error_frames": 0.0002440312500766595,
+    "max_travel_error_mm": 0.06896517841600058,
+    "max_held_error": 0.0,
+    "max_lens_error_mm": 4.999999703159119e-08,
+    "held_key_frames": 16843,
+    "animated_keys": 77
+  },
+  "edit": {
+    "matched_sources": 4787,
+    "distinct_sources_checked": 4786,
+    "edit_frame_checks": 7470,
+    "max_opacity_error": 8.892258307469092e-08,
+    "max_scale_error": 2.9779847809940918e-08,
+    "dissolves": 10,
+    "cuts": 12
+  }
+}

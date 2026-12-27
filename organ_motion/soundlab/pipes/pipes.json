@@ -1,0 +1,590 @@
+{
+  "Bourdon8/030-F#.wav": {
+    "root": 30.070110404631123,
+    "begin": 33164,
+    "end": 87293,
+    "release": 152304,
+    "frames": 219216
+  },
+  "Bourdon8/031-G.wav": {
+    "root": 31.061924782348797,
+    "begin": 46550,
+    "end": 109249,
+    "release": 125582,
+    "frames": 199963
+  },
+  "Bourdon8/042-F#.wav": {
+    "root": 42.067332367412746,
+    "begin": 67694,
+    "end": 111868,
+    "release": 154464,
+    "frames": 221787
+  },
+  "Bourdon8/043-G.wav": {
+    "root": 43.062313391128555,
+    "begin": 32191,
+    "end": 80143,
+    "release": 125067,
+    "frames": 200339
+  },
+  "Bourdon8/054-F#.wav": {
+    "root": 54.091145233018324,
+    "begin": 75257,
+    "end": 125038,
+    "release": 146888,
+    "frames": 245948
+  },
+  "Bourdon8/055-G.wav": {
+    "root": 55.08908688253723,
+    "begin": 69976,
+    "end": 122367,
+    "release": 154999,
+    "frames": 243543
+  },
+  "Bourdon8/066-F#.wav": {
+    "root": 66.13824265496805,
+    "begin": 46319,
+    "end": 133218,
+    "release": 147078,
+    "frames": 264751
+  },
+  "Bourdon8/067-G.wav": {
+    "root": 67.07799875363708,
+    "begin": 84078,
+    "end": 128204,
+    "release": 146435,
+    "frames": 256434
+  },
+  "Bourdon8/078-F#.wav": {
+    "root": 78.1672151973471,
+    "begin": 18486,
+    "end": 29764,
+    "release": 43981,
+    "frames": 73657
+  },
+  "Bourdon8/079-G.wav": {
+    "root": 79.12218044279143,
+    "begin": 22961,
+    "end": 29833,
+    "release": 42316,
+    "frames": 80228
+  },
+  "Bourdon8/090-F#.wav": {
+    "root": 90.13526696199551,
+    "begin": 30010,
+    "end": 42456,
+    "release": 52459,
+    "frames": 87502
+  },
+  "Bourdon8/091-G.wav": {
+    "root": 91.1487609455362,
+    "begin": 33186,
+    "end": 42471,
+    "release": 51677,
+    "frames": 96765
+  },
+  "Bourdon8/102-F#.wav": {
+    "root": 102.13583381916396,
+    "begin": 26848,
+    "end": 42502,
+    "release": 50430,
+    "frames": 83361
+  },
+  "Bourdon8/103-G.wav": {
+    "root": 103.14847529260442,
+    "begin": 28042,
+    "end": 36895,
+    "release": 50101,
+    "frames": 92624
+  },
+  "FlHarm8/042-F#.wav": {
+    "root": 42.17739662551321,
+    "begin": 70636,
+    "end": 161232,
+    "release": 192456,
+    "frames": 285705
+  },
+  "FlHarm8/043-G.wav": {
+    "root": 43.0358239391353,
+    "begin": 43742,
+    "end": 122777,
+    "release": 147357,
+    "frames": 225628
+  },
+  "FlHarm8/054-F#.wav": {
+    "root": 54.13278211071156,
+    "begin": 75774,
+    "end": 155502,
+    "release": 178719,
+    "frames": 258324
+  },
+  "FlHarm8/055-G.wav": {
+    "root": 55.135094416560605,
+    "begin": 82852,
+    "end": 127278,
+    "release": 128441,
+    "frames": 222931
+  },
+  "FlHarm8/066-F#.wav": {
+    "root": 66.12900337646715,
+    "begin": 55353,
+    "end": 105873,
+    "release": 129977,
+    "frames": 221217
+  },
+  "FlHarm8/067-G.wav": {
+    "root": 67.13140885881148,
+    "begin": 85242,
+    "end": 128562,
+    "release": 162263,
+    "frames": 255440
+  },
+  "FlHarm8/078-F#.wav": {
+    "root": 78.13558058952913,
+    "begin": 89054,
+    "end": 102831,
+    "release": 158928,
+    "frames": 232212
+  },
+  "FlHarm8/079-G.wav": {
+    "root": 79.13076590234414,
+    "begin": 49539,
+    "end": 125801,
+    "release": 194316,
+    "frames": 282025
+  },
+  "FlHarm8/090-F#.wav": {
+    "root": 90.05828593089245,
+    "begin": 74434,
+    "end": 136301,
+    "release": 175071,
+    "frames": 287220
+  },
+  "FlHarm8/091-G.wav": {
+    "root": 91.0720238222275,
+    "begin": 52010,
+    "end": 147921,
+    "release": 160152,
+    "frames": 270313
+  },
+  "FlHarm8/102-F#.wav": {
+    "root": 102.05843258020468,
+    "begin": 57941,
+    "end": 84108,
+    "release": 86408,
+    "frames": 143607
+  },
+  "FlHarm8/103-G.wav": {
+    "root": 103.07273154309951,
+    "begin": 39411,
+    "end": 67743,
+    "release": 80680,
+    "frames": 135154
+  },
+  "Gamba8/042-F#.wav": {
+    "root": 42.13684495235793,
+    "begin": 128128,
+    "end": 172586,
+    "release": 204369,
+    "frames": 305615
+  },
+  "Gamba8/043-G.wav": {
+    "root": 43.137283221352845,
+    "begin": 61871,
+    "end": 109198,
+    "release": 135039,
+    "frames": 228439
+  },
+  "Gamba8/054-F#.wav": {
+    "root": 54.13710173848085,
+    "begin": 57796,
+    "end": 102018,
+    "release": 204370,
+    "frames": 303788
+  },
+  "Gamba8/055-G.wav": {
+    "root": 55.13595956005156,
+    "begin": 62728,
+    "end": 106931,
+    "release": 134851,
+    "frames": 229053
+  },
+  "Gamba8/066-F#.wav": {
+    "root": 66.12268263543956,
+    "begin": 47995,
+    "end": 100191,
+    "release": 181982,
+    "frames": 291121
+  },
+  "Gamba8/067-G.wav": {
+    "root": 67.13191298465244,
+    "begin": 48862,
+    "end": 92965,
+    "release": 112691,
+    "frames": 202332
+  },
+  "Gamba8/078-F#.wav": {
+    "root": 78.11813122080639,
+    "begin": 59925,
+    "end": 104079,
+    "release": 125598,
+    "frames": 209907
+  },
+  "Gamba8/079-G.wav": {
+    "root": 79.1331795330625,
+    "begin": 29400,
+    "end": 73553,
+    "release": 119285,
+    "frames": 209209
+  },
+  "Gamba8/090-F#.wav": {
+    "root": 90.11129214405082,
+    "begin": 122453,
+    "end": 166626,
+    "release": 174033,
+    "frames": 260531
+  },
+  "Gamba8/091-G.wav": {
+    "root": 91.13321007741615,
+    "begin": 39496,
+    "end": 83790,
+    "release": 179210,
+    "frames": 273328
+  },
+  "Hautbois8/042-F#.wav": {
+    "root": 42.118468122789636,
+    "begin": 80414,
+    "end": 111661,
+    "release": 134105,
+    "frames": 267933
+  },
+  "Hautbois8/043-G.wav": {
+    "root": 43.10762879066169,
+    "begin": 76157,
+    "end": 140109,
+    "release": 160136,
+    "frames": 295689
+  },
+  "Hautbois8/054-F#.wav": {
+    "root": 54.12572673126124,
+    "begin": 68500,
+    "end": 129326,
+    "release": 164495,
+    "frames": 303796
+  },
+  "Hautbois8/055-G.wav": {
+    "root": 55.13608964742161,
+    "begin": 66877,
+    "end": 97908,
+    "release": 130784,
+    "frames": 273479
+  },
+  "Hautbois8/066-F#.wav": {
+    "root": 66.09375956328586,
+    "begin": 57063,
+    "end": 63346,
+    "release": 145794,
+    "frames": 276469
+  },
+  "Hautbois8/067-G.wav": {
+    "root": 67.09927284345031,
+    "begin": 71245,
+    "end": 97868,
+    "release": 150913,
+    "frames": 291410
+  },
+  "Hautbois8/078-F#.wav": {
+    "root": 78.15776681597345,
+    "begin": 47401,
+    "end": 74625,
+    "release": 135801,
+    "frames": 288250
+  },
+  "Hautbois8/079-G.wav": {
+    "root": 79.13977130525745,
+    "begin": 106983,
+    "end": 116024,
+    "release": 137163,
+    "frames": 283248
+  },
+  "Hautbois8/090-F#.wav": {
+    "root": 90.16724429139867,
+    "begin": 117094,
+    "end": 119308,
+    "release": 153475,
+    "frames": 281661
+  },
+  "Hautbois8/091-G.wav": {
+    "root": 91.12877541198395,
+    "begin": 56428,
+    "end": 78482,
+    "release": 125836,
+    "frames": 218908
+  },
+  "Montre8/030-F#.wav": {
+    "root": 30.173023941926658,
+    "begin": 76880,
+    "end": 135401,
+    "release": 185969,
+    "frames": 270480
+  },
+  "Montre8/031-G.wav": {
+    "root": 31.14308099867776,
+    "begin": 74811,
+    "end": 145338,
+    "release": 186435,
+    "frames": 279002
+  },
+  "Montre8/042-F#.wav": {
+    "root": 42.17301756283268,
+    "begin": 56306,
+    "end": 143638,
+    "release": 164450,
+    "frames": 249120
+  },
+  "Montre8/043-G.wav": {
+    "root": 43.15146867395379,
+    "begin": 56335,
+    "end": 146913,
+    "release": 182854,
+    "frames": 274721
+  },
+  "Montre8/054-F#.wav": {
+    "root": 54.152132525341585,
+    "begin": 78005,
+    "end": 137309,
+    "release": 191071,
+    "frames": 321217
+  },
+  "Montre8/055-G.wav": {
+    "root": 55.143220339901745,
+    "begin": 44867,
+    "end": 141729,
+    "release": 164479,
+    "frames": 284571
+  },
+  "Montre8/066-F#.wav": {
+    "root": 66.13786730589345,
+    "begin": 69125,
+    "end": 153661,
+    "release": 167497,
+    "frames": 312763
+  },
+  "Montre8/067-G.wav": {
+    "root": 67.14383727568202,
+    "begin": 33250,
+    "end": 139127,
+    "release": 149984,
+    "frames": 282971
+  },
+  "Montre8/078-F#.wav": {
+    "root": 78.10819174372591,
+    "begin": 61283,
+    "end": 111033,
+    "release": 131740,
+    "frames": 263449
+  },
+  "Montre8/079-G.wav": {
+    "root": 79.14153143111616,
+    "begin": 106768,
+    "end": 213720,
+    "release": 273927,
+    "frames": 396165
+  },
+  "Montre8/090-F#.wav": {
+    "root": 90.04102291888557,
+    "begin": 70264,
+    "end": 137326,
+    "release": 186416,
+    "frames": 313571
+  },
+  "Montre8/091-G.wav": {
+    "root": 91.10036214697175,
+    "begin": 51105,
+    "end": 117828,
+    "release": 157103,
+    "frames": 286424
+  },
+  "Montre8/102-F#.wav": {
+    "root": 102.0382778334897,
+    "begin": 46436,
+    "end": 73567,
+    "release": 117613,
+    "frames": 242316
+  },
+  "Montre8/103-G.wav": {
+    "root": 103.09965239954181,
+    "begin": 44179,
+    "end": 143821,
+    "release": 155375,
+    "frames": 282447
+  },
+  "Octavin2/042-F#.wav": {
+    "root": 65.8138280136045,
+    "begin": 112798,
+    "end": 150515,
+    "release": 186565,
+    "frames": 308395
+  },
+  "Octavin2/043-G.wav": {
+    "root": 66.81721075857058,
+    "begin": 105407,
+    "end": 168962,
+    "release": 201839,
+    "frames": 316826
+  },
+  "Octavin2/054-F#.wav": {
+    "root": 77.81935538211837,
+    "begin": 114730,
+    "end": 170490,
+    "release": 197537,
+    "frames": 289523
+  },
+  "Octavin2/055-G.wav": {
+    "root": 78.80812710733153,
+    "begin": 91984,
+    "end": 137372,
+    "release": 169007,
+    "frames": 273598
+  },
+  "Octavin2/066-F#.wav": {
+    "root": 89.80708183115348,
+    "begin": 104334,
+    "end": 146394,
+    "release": 151323,
+    "frames": 273519
+  },
+  "Octavin2/067-G.wav": {
+    "root": 90.82758816797286,
+    "begin": 60734,
+    "end": 110959,
+    "release": 149542,
+    "frames": 271737
+  },
+  "Octavin2/078-F#.wav": {
+    "root": 101.82400229247287,
+    "begin": 65539,
+    "end": 144236,
+    "release": 150235,
+    "frames": 242029
+  },
+  "Octavin2/079-G.wav": {
+    "root": 102.84446222125553,
+    "begin": 73370,
+    "end": 126426,
+    "release": 132731,
+    "frames": 228826
+  },
+  "Octavin2/090-F#.wav": {
+    "root": 113.81226993841119,
+    "begin": 48304,
+    "end": 122563,
+    "release": 173164,
+    "frames": 271603
+  },
+  "Octavin2/091-G.wav": {
+    "root": 114.85977315437049,
+    "begin": 84793,
+    "end": 210393,
+    "release": 215480,
+    "frames": 296813
+  },
+  "Trompette8/030-F#.wav": {
+    "root": 30.107941727386788,
+    "begin": 74971,
+    "end": 132696,
+    "release": 177441,
+    "frames": 344734
+  },
+  "Trompette8/031-G.wav": {
+    "root": 31.13123907474801,
+    "begin": 61903,
+    "end": 125323,
+    "release": 179058,
+    "frames": 341703
+  },
+  "Trompette8/042-F#.wav": {
+    "root": 42.12843411695212,
+    "begin": 48790,
+    "end": 130168,
+    "release": 156161,
+    "frames": 323767
+  },
+  "Trompette8/043-G.wav": {
+    "root": 43.12999132927507,
+    "begin": 80500,
+    "end": 163570,
+    "release": 173954,
+    "frames": 336816
+  },
+  "Trompette8/054-F#.wav": {
+    "root": 54.12695710314438,
+    "begin": 64531,
+    "end": 121801,
+    "release": 144584,
+    "frames": 292660
+  },
+  "Trompette8/055-G.wav": {
+    "root": 55.141666144365445,
+    "begin": 69476,
+    "end": 138435,
+    "release": 166429,
+    "frames": 317744
+  },
+  "Trompette8/066-F#.wav": {
+    "root": 66.13241082895547,
+    "begin": 49395,
+    "end": 109010,
+    "release": 150653,
+    "frames": 296818
+  },
+  "Trompette8/067-G.wav": {
+    "root": 67.11845212359913,
+    "begin": 90783,
+    "end": 120615,
+    "release": 141105,
+    "frames": 283779
+  },
+  "Trompette8/078-F#.wav": {
+    "root": 78.1329507525079,
+    "begin": 64626,
+    "end": 116848,
+    "release": 153249,
+    "frames": 288089
+  },
+  "Trompette8/079-G.wav": {
+    "root": 79.13129280670546,
+    "begin": 63272,
+    "end": 91241,
+    "release": 142006,
+    "frames": 276044
+  },
+  "Trompette8/090-F#.wav": {
+    "root": 90.10292756441049,
+    "begin": 61511,
+    "end": 89473,
+    "release": 202118,
+    "frames": 327165
+  },
+  "Trompette8/091-G.wav": {
+    "root": 91.11884374497458,
+    "begin": 51531,
+    "end": 93066,
+    "release": 156348,
+    "frames": 260294
+  },
+  "Trompette8/102-F#.wav": {
+    "root": 102.1030347617343,
+    "begin": 63936,
+    "end": 91735,
+    "release": 200941,
+    "frames": 327165
+  },
+  "Trompette8/103-G.wav": {
+    "root": 103.1192129952833,
+    "begin": 122713,
+    "end": 143326,
+    "release": 153064,
+    "frames": 327165
+  }
+}

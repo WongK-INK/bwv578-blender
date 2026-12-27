@@ -1,0 +1,25 @@
+MakeHuman HM08 skin maps for the BWV 578 hand model
+
+All five textures listed below are released under CC0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Mindfront, Aksel skin
+MakeHuman Community, Skins 02, entry mindfront_aksel_skin (CC0).
+https://static.makehumancommunity.org/assets/assetpacks/skins02.html
+https://files.makehumancommunity.org/asset_packs/skins02/skins02_cc0.zip
+Source folder inside the official pack: skins/mindfront_aksel_skin/
+Material definition: mindfront_aksel_skin.mhmat
+Aksel_Skin_diffuse.png     CRC-32 041B1E0D
+Aksel_Skin_NRM.png         CRC-32 BF9A6E39
+Aksel_Skin_SPEC.png        CRC-32 E6E378A7
+
+MakeHuman system assets, young_caucasian_male and middleage_caucasian_male (CC0).
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip
+See the included material definitions for the explicit September 2020 CC0 statement.
+Data Collection AB, Joel Palmius and Jonas Hauquier.
+young_lightskinned_male_diffuse.png         CRC-32 E723C591
+middleage_lightskinned_male_diffuse.png    CRC-32 6520DCA9
+
+Files were extracted unmodified from official ZIP archives. All textures are 2048 by 2048.
+Use the original HM08 UV coordinates and tangent-space non-color normal map.

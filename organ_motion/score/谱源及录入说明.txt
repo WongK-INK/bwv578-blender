@@ -1,0 +1,9 @@
+巴赫《g 小调赋格》BWV 578
+
+录入所用的底本为 Ernst Naumann 编订的 Bach-Gesellschaft Ausgabe 第 38 卷，Leipzig，Breitkopf & Härtel，1891，版号 B.W. XXXVIII。该曲为第 XVIII 首，印刷页码 116–120。IMSLP 的同版曲目记录为 #04395，标注为 Public Domain。
+https://imslp.org/wiki/Fugue_in_G_minor,_BWV_578_(Bach,_Johann_Sebastian)
+原卷扫描来源为 Internet Archive，原始扫描 PDF 第 174–178 页。
+https://archive.org/download/bach-gesellschaft-ausgabe/BGA%20Band%2038.pdf
+
+预览节选取自印刷页 117 的第 17 小节第 3 拍至第 21 小节第 2 拍末。脚键从此段第一音开始进入。第 117 页抽取文件与原卷同尺寸栅格化像素完全一致。
+BWV578_17b3_21b2_v2.json 是校订版事件表。每条依次为开始位置、持续时间、MIDI 音高、声部，开始和持续时间都以十六分音符为单位。RH 为右手、LH 为左手、Pedal 为脚键。从 0 开始，共 64 个十六分音符。表中左手位置 20 和右手位置 32 的颤音只写主音，左手位置 23 和 23.5 保留谱面写出的两个三十二分音符。具体颤音奏法、指法、脚法及音色由演奏设计决定。

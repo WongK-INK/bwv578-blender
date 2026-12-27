@@ -1,0 +1,35 @@
+MakeHuman hm08 right hand | CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+makehuman-base.obj
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/3dobjs/base.obj
+SHA256 8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c
+# This is a mesh file for MakeHuman
+#
+# This asset was explicitly released as CC0 in september 2020. The license
+# text for CC0 can be found in the root of this repository.
+#
+# The copyright holders at the point of the release to CC0 were:
+#
+# Copyright (C) 2020 Data Collection AB, https://www.datacollection.se
+# Copyright (C) 2020 Joel Palmius
+# Copyright (C) 2020 Jonas Hauquier
+#
+# The primary legal contact for MakeHuman is Data Collection AB.
+#
+# For more information, see homepage at http://www.makehumancommunity.org
+#
+# basemesh hm08
+default_weights.mhw
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/rigs/default_weights.mhw
+SHA256 0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625
+(c) 2021 Data Collection AB, Joel Palmius, Jonas Hauquier
+License: CC0
+
+default.mhskel
+https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/rigs/default.mhskel
+SHA256 99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24
+(c) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier
+License: CC0
+
+Derived geometry: body faces only, right hand cropped 40 mm proximal to the wrist. Millimetres, x pinky, y distal, z dorsal. Zero-based vertex and face indices for JSON. Skin weights from original default_weights.mhw, normalize per vertex. Nail areas extracted using four topological poles per digit; these are central nail faces, not separate mesh pieces. Original joint coordinates verified against default.mhskel.

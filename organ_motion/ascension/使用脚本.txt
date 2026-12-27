@@ -1,0 +1,49 @@
+BWV 578  |  教堂运镜版制作文件
+
+观看成片或调整模型时，只需使用成片 MP4 或主工程 .blend。以下文件供重新制作分镜时使用。
+
+在项目根目录「BWV578」下启动 PowerShell。下面的变量只作用于当前终端会话。
+
+$work = (Get-Location).Path
+$code = Join-Path $work '脚本\教堂运镜版'
+$file = Join-Path $work '工程\BWV578_教堂运镜版.blend'
+$env:BWV_MEDIA = Join-Path $work '素材\教堂运镜版'
+$env:TEMP = Join-Path $work '临时文件'
+$env:TMP = $env:TEMP
+$env:TMPDIR = $env:TEMP
+$env:BLENDER_USER_RESOURCES = Join-Path $work '缓存\Blender_5.3'
+$env:BLENDER_USER_CONFIG = Join-Path $work '缓存\Blender_5.3\config'
+$env:CUDA_CACHE_PATH = Join-Path $work '缓存\cuda'
+$env:OPTIX_CACHE_PATH = Join-Path $work '缓存\optix'
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:PYTHONUTF8 = '1'
+$blender = 'D:\Blender\blender.exe'
+
+重新渲染修改过的镜头
+
+先在主工程中完成修改，另存为新的 .blend，并将上面的 $file 指向新路径。以下命令会把第 10、11、12 镜写到单独的子目录。
+
+$env:IDS = '10,11,12'
+$env:OUTPUT = Join-Path $work '渲染\重新拍摄_01'
+& $blender -b $file --python-exit-code 1 -P (Join-Path $code 'recast.py')
+
+recast.py 使用已保存的场景 03 至 06。原始逐帧素材在「素材\教堂运镜版\frames」。重新拍摄后在新工程 02 的视频序列编辑器中将相应图像序列指向新的文件夹。
+各镜头在相邻叠化处会多渲染若干帧。shots.json 中 first、last 是带重叠的源画面区间，start、end 是剪辑切点区间，首尾都计入。
+默认输出目录若已有同名帧，会停止写入，改用另一个工作目录即可。只想检查首帧、中帧和末帧时，运行命令前将 $env:PROOF 设为 '0,0.5,1'。
+
+重做合成
+
+改完剪辑后，要使新版序列的调整全部生效，在场景 02 直接渲染，或设置 $env:ONLY 为 'all'，$env:COMPOSED 为 D 盘新目录，再运行 conform.py。
+外部 Python 3.12 配合 PyAV 19、NumPy、Pillow、SciPy，可用 encode.py 压制。全部画面都重做合成时须设 $env:FULL 为 '1'，并把 $env:MP4 设为新的 D 盘视频路径。
+片长、帧率、声音文件以及切点与本版不一致时，需要相应地调整脚本。项目里的检测程序按照本版的片长和乐句检查。
+
+文件索引
+
+Stage.blend 保存在「素材\教堂运镜版」。这是构建脚本使用的底模，带原始琴键演奏、乐谱换页和教堂基础结构。主工程包含完整的新版场景。
+cut.py 和 cameras.py 保存分镜时间、轨道、对焦和运动曲线。craft.py 是几何工具。
+console.py 和 joinery.py 建立琴柜、脚键、长凳和照明。action.py 建立机械风柜。
+hall.py、votives.py 和 tracery.py 负责教堂内景、烛台和玻璃窗。square.py、dusk.py、town.py 负责教堂外景和街区。
+record.py 在底模上生成单组分镜。assemble.py 在底模上建立六个场景。transport.py 将素材目录写成发布工程的相对路径。
+music.py 读取 1891 年谱面对应的文本。organ_midi.py 读写三通道演奏数据。registration.json 的每条记录依次为按下秒数、松开秒数、MIDI 键号、键盘名称。
+check_project.py 核对保存后的路径和剪辑。movement.py 逐帧验证琴键与风阀。sight.py 检查琴凳，view_safety.py 检查琴台各部件对活动琴键的遮挡，exterior_view.py 检查外景遮挡。
+audit.py、meter.py、pixel_action.py 和 transitions.py 分别检查声画、响度、键尖图像变化与过渡。检测结果保存在 audit.json 及 qa 子目录内。

@@ -1,0 +1,600 @@
+[
+ {
+  "i": 1,
+  "short": "Solo",
+  "title": "独奏主题",
+  "start": 1,
+  "end": 538,
+  "seconds": 0.0,
+  "eye": [
+   0.244,
+   -0.467,
+   1.25
+  ],
+  "at": [
+   0.032,
+   0.05,
+   0.868
+  ],
+  "lens": 57.5,
+  "iris": 5.8,
+  "offset": -0.009,
+  "ratio": 1.027,
+  "blend": 0,
+  "first": 1,
+  "last": 538,
+  "keys": true
+ },
+ {
+  "i": 2,
+  "short": "Answer",
+  "title": "第二声部",
+  "start": 539,
+  "end": 847,
+  "seconds": 17.94286,
+  "eye": [
+   -0.323,
+   -0.682,
+   1.315
+  ],
+  "at": [
+   0.056,
+   0.003,
+   0.836
+  ],
+  "lens": 45.6,
+  "iris": 7.1,
+  "offset": -0.009,
+  "ratio": 1.023,
+  "blend": 0,
+  "first": 539,
+  "last": 856,
+  "keys": true
+ },
+ {
+  "i": 3,
+  "short": "Reeds",
+  "title": "银管与管口",
+  "start": 848,
+  "end": 1102,
+  "seconds": 28.22857,
+  "eye": [
+   51.564,
+   -6.37,
+   7.137
+  ],
+  "at": [
+   50.286,
+   -1.845,
+   8.06
+  ],
+  "lens": 48.5,
+  "iris": 4.2,
+  "offset": -0.087,
+  "ratio": 1.022,
+  "blend": 9,
+  "first": 839,
+  "last": 1102,
+  "keys": false
+ },
+ {
+  "i": 4,
+  "short": "Tenor",
+  "title": "低声部进入",
+  "start": 1103,
+  "end": 1463,
+  "seconds": 36.74546,
+  "eye": [
+   0.067,
+   -0.762,
+   1.515
+  ],
+  "at": [
+   0.009,
+   0.003,
+   0.842
+  ],
+  "lens": 52.0,
+  "iris": 7.4,
+  "offset": -0.03,
+  "ratio": 1.024,
+  "blend": 0,
+  "first": 1103,
+  "last": 1472,
+  "keys": true
+ },
+ {
+  "i": 5,
+  "short": "Leaf",
+  "title": "鎏金卷叶",
+  "start": 1464,
+  "end": 1718,
+  "seconds": 48.75046,
+  "eye": [
+   46.26,
+   -5.65,
+   10.02
+  ],
+  "at": [
+   48.46,
+   -1.65,
+   12.053
+  ],
+  "lens": 55.0,
+  "iris": 3.8,
+  "offset": -0.12,
+  "ratio": 1.019,
+  "blend": 9,
+  "first": 1455,
+  "last": 1718,
+  "keys": false
+ },
+ {
+  "i": 6,
+  "short": "Manuels",
+  "title": "脚键应答",
+  "start": 1719,
+  "end": 1926,
+  "seconds": 57.27143,
+  "eye": [
+   0.349,
+   -0.666,
+   1.388
+  ],
+  "at": [
+   0.067,
+   0.014,
+   0.854
+  ],
+  "lens": 47.5,
+  "iris": 6.4,
+  "offset": -0.006,
+  "ratio": 1.029,
+  "blend": 0,
+  "first": 1719,
+  "last": 1935,
+  "keys": true
+ },
+ {
+  "i": 7,
+  "short": "Pipes",
+  "title": "银管仰拍",
+  "start": 1927,
+  "end": 2027,
+  "seconds": 64.19216,
+  "eye": [
+   46.22,
+   -10.12,
+   5.78
+  ],
+  "at": [
+   50.12,
+   -1.44,
+   10.755
+  ],
+  "lens": 32.5,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.019,
+  "blend": 9,
+  "first": 1918,
+  "last": 2027,
+  "keys": false
+ },
+ {
+  "i": 8,
+  "short": "Nave",
+  "title": "中殿全景",
+  "start": 2028,
+  "end": 2388,
+  "seconds": 67.56382,
+  "eye": [
+   50,
+   -17.34,
+   2.25
+  ],
+  "at": [
+   50,
+   -1.76,
+   9.01
+  ],
+  "lens": 25.8,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.017,
+  "blend": 0,
+  "first": 2028,
+  "last": 2400,
+  "keys": false
+ },
+ {
+  "i": 9,
+  "short": "Fugue",
+  "title": "琴台复调",
+  "start": 2389,
+  "end": 2801,
+  "seconds": 79.60465,
+  "eye": [
+   -0.397,
+   -0.769,
+   1.314
+  ],
+  "at": [
+   -0.045,
+   -0.003,
+   0.84
+  ],
+  "lens": 44.5,
+  "iris": 7.0,
+  "offset": -0.009,
+  "ratio": 1.028,
+  "blend": 12,
+  "first": 2377,
+  "last": 2801,
+  "keys": true
+ },
+ {
+  "i": 10,
+  "short": "Room",
+  "title": "持续低音",
+  "start": 2802,
+  "end": 3213,
+  "seconds": 93.37143,
+  "eye": [
+   0.0,
+   -1.486,
+   1.232
+  ],
+  "at": [
+   0.0,
+   -0.045,
+   0.946
+  ],
+  "lens": 36.4,
+  "iris": 8.0,
+  "offset": -0.046,
+  "ratio": 1.026,
+  "blend": 0,
+  "first": 2802,
+  "last": 3224,
+  "keys": true
+ },
+ {
+  "i": 11,
+  "short": "Tribune",
+  "title": "教堂穹顶",
+  "start": 3214,
+  "end": 3521,
+  "seconds": 107.08571,
+  "eye": [
+   50.0,
+   -11.47,
+   8.24
+  ],
+  "at": [
+   50.0,
+   -3.5,
+   12.613
+  ],
+  "lens": 26.9,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.022,
+  "blend": 11,
+  "first": 3203,
+  "last": 3521,
+  "keys": false
+ },
+ {
+  "i": 12,
+  "short": "Voice",
+  "title": "两层手键",
+  "start": 3522,
+  "end": 3933,
+  "seconds": 117.37143,
+  "eye": [
+   0.426,
+   -0.585,
+   1.295
+  ],
+  "at": [
+   0.004,
+   -0.006,
+   0.838
+  ],
+  "lens": 45.5,
+  "iris": 6.7,
+  "offset": -0.009,
+  "ratio": 1.023,
+  "blend": 0,
+  "first": 3522,
+  "last": 3942,
+  "keys": true
+ },
+ {
+  "i": 13,
+  "short": "Aisle",
+  "title": "柱廊",
+  "start": 3934,
+  "end": 4138,
+  "seconds": 131.08868,
+  "eye": [
+   45.39,
+   -14.61,
+   2.96
+  ],
+  "at": [
+   50.84,
+   -1.885,
+   9.44
+  ],
+  "lens": 31.0,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.02,
+  "blend": 9,
+  "first": 3925,
+  "last": 4138,
+  "keys": false
+ },
+ {
+  "i": 14,
+  "short": "Trill",
+  "title": "双声颤音",
+  "start": 4139,
+  "end": 4601,
+  "seconds": 137.94286,
+  "eye": [
+   -0.211,
+   -0.68,
+   1.467
+  ],
+  "at": [
+   0.025,
+   0.002,
+   0.837
+  ],
+  "lens": 51.8,
+  "iris": 7.3,
+  "offset": -0.02,
+  "ratio": 1.027,
+  "blend": 0,
+  "first": 4139,
+  "last": 4611,
+  "keys": true
+ },
+ {
+  "i": 15,
+  "short": "Chorus",
+  "title": "管列与冠饰",
+  "start": 4602,
+  "end": 4858,
+  "seconds": 153.37143,
+  "eye": [
+   55.34,
+   -8.53,
+   9.811
+  ],
+  "at": [
+   50.059,
+   -1.563,
+   11.98
+  ],
+  "lens": 35.8,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.021,
+  "blend": 10,
+  "first": 4592,
+  "last": 4858,
+  "keys": false
+ },
+ {
+  "i": 16,
+  "short": "Lower",
+  "title": "低音转调",
+  "start": 4859,
+  "end": 5167,
+  "seconds": 161.94286,
+  "eye": [
+   0.197,
+   -0.804,
+   1.357
+  ],
+  "at": [
+   -0.018,
+   -0.008,
+   0.851
+  ],
+  "lens": 43.0,
+  "iris": 6.4,
+  "offset": -0.01,
+  "ratio": 1.026,
+  "blend": 0,
+  "first": 4859,
+  "last": 5167,
+  "keys": true
+ },
+ {
+  "i": 17,
+  "short": "Console",
+  "title": "全琴台",
+  "start": 5168,
+  "end": 5578,
+  "seconds": 172.22857,
+  "eye": [
+   0.96,
+   -2.545,
+   1.295
+  ],
+  "at": [
+   0.01,
+   -0.092,
+   0.562
+  ],
+  "lens": 32.2,
+  "iris": 8.0,
+  "offset": -0.003,
+  "ratio": 1.025,
+  "blend": 0,
+  "first": 5168,
+  "last": 5587,
+  "keys": true
+ },
+ {
+  "i": 18,
+  "short": "Light",
+  "title": "长明灯",
+  "start": 5579,
+  "end": 5887,
+  "seconds": 185.94286,
+  "eye": [
+   55.55,
+   -14.3,
+   5.51
+  ],
+  "at": [
+   50.71,
+   -1.76,
+   8.36
+  ],
+  "lens": 49.0,
+  "iris": 3.3,
+  "offset": -8.6,
+  "ratio": 1.017,
+  "blend": 9,
+  "first": 5570,
+  "last": 5887,
+  "keys": false
+ },
+ {
+  "i": 19,
+  "short": "Invert",
+  "title": "声部交接",
+  "start": 5888,
+  "end": 6195,
+  "seconds": 196.22857,
+  "eye": [
+   -0.488,
+   -0.814,
+   1.439
+  ],
+  "at": [
+   -0.065,
+   -0.02,
+   0.828
+  ],
+  "lens": 41.5,
+  "iris": 7.6,
+  "offset": 0.004,
+  "ratio": 1.026,
+  "blend": 0,
+  "first": 5888,
+  "last": 6204,
+  "keys": true
+ },
+ {
+  "i": 20,
+  "short": "Crown",
+  "title": "拱顶与中央塔",
+  "start": 6196,
+  "end": 6453,
+  "seconds": 206.51429,
+  "eye": [
+   50.0,
+   -8.45,
+   7.98
+  ],
+  "at": [
+   50.0,
+   -1.655,
+   11.92
+  ],
+  "lens": 38.0,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.025,
+  "blend": 9,
+  "first": 6187,
+  "last": 6453,
+  "keys": false
+ },
+ {
+  "i": 21,
+  "short": "Ritorno",
+  "title": "主题再现",
+  "start": 6454,
+  "end": 6710,
+  "seconds": 215.08571,
+  "eye": [
+   0.39,
+   -0.739,
+   1.378
+  ],
+  "at": [
+   0.043,
+   0.003,
+   0.852
+  ],
+  "lens": 47.0,
+  "iris": 6.4,
+  "offset": -0.018,
+  "ratio": 1.028,
+  "blend": 0,
+  "first": 6454,
+  "last": 6710,
+  "keys": true
+ },
+ {
+  "i": 22,
+  "short": "Cadence",
+  "title": "终止式",
+  "start": 6711,
+  "end": 6984,
+  "seconds": 223.65714,
+  "eye": [
+   0.032,
+   -0.695,
+   1.485
+  ],
+  "at": [
+   0.032,
+   0.01,
+   0.844
+  ],
+  "lens": 50.0,
+  "iris": 7.5,
+  "offset": -0.014,
+  "ratio": 1.023,
+  "blend": 0,
+  "first": 6711,
+  "last": 6999,
+  "keys": true
+ },
+ {
+  "i": 23,
+  "short": "Nave",
+  "title": "尾声 · 中殿",
+  "start": 6985,
+  "end": 7266,
+  "seconds": 232.81143,
+  "eye": [
+   50,
+   -17.34,
+   2.25
+  ],
+  "at": [
+   50,
+   -1.76,
+   9.01
+  ],
+  "lens": 25.8,
+  "iris": 0,
+  "offset": 0,
+  "ratio": 1.017,
+  "blend": 15,
+  "first": 6970,
+  "last": 7266,
+  "keys": false
+ }
+]

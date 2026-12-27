@@ -1,0 +1,362 @@
+{
+ "mode": "final",
+ "assets": {
+  "scenes": 6,
+  "separate_render_stages": 4,
+  "samples": 11625600,
+  "score_pages": 5,
+  "score_onsets": 1798
+ },
+ "edit": {
+  "unique_frame_paths": 7512,
+  "source_pngs_checked": 7512,
+  "native_scale": true,
+  "dissolves": 11,
+  "direct_cuts": 28,
+  "opacity_error": 8.530316586430331e-08
+ },
+ "motion": {
+  "frames": 7266,
+  "hinge_checks": 1104432,
+  "onsets": 1798,
+  "by_division": {
+   "Manual_II": 910,
+   "Manual_I": 709,
+   "Pedal": 179
+  },
+  "onsets_max_frame_error": 0.0002440312500766595,
+  "travel_error_mm": 0.06896517841600058,
+  "held_key_frames": 16843,
+  "max_hold_error": 0,
+  "action_valve_frames": 157,
+  "maximum_rig_error": 2.1192117144464007e-08,
+  "open_pallet_checks": 131,
+  "played_tips_in_frame": 932,
+  "screen_margin": 0.07383914291858673,
+  "tracking_pairs": 866,
+  "pedal_shots_checked": 13,
+  "total_visible_pedal_events": 153,
+  "paths": {
+   "Subject": {
+    "travel_m": 0.29244,
+    "peak_step_m": 0.001586,
+    "source_frames": 229,
+    "minimum_nonzero_step": 0.000169,
+    "position_error": 0.000743,
+    "lens_error": 0.00444
+   },
+   "Continuation": {
+    "travel_m": 0.21657,
+    "peak_step_m": 0.001627,
+    "source_frames": 162,
+    "minimum_nonzero_step": 0.0002251,
+    "position_error": 0.000843,
+    "lens_error": 0.02601
+   },
+   "Mouth": {
+    "travel_m": 1.75621,
+    "peak_step_m": 0.012473,
+    "source_frames": 167,
+    "minimum_nonzero_step": 0.0020092,
+    "position_error": 0.006861,
+    "lens_error": 0.01398
+   },
+   "Answer": {
+    "travel_m": 0.32624,
+    "peak_step_m": 0.001914,
+    "source_frames": 204,
+    "minimum_nonzero_step": 0.0002426,
+    "position_error": 0.000869,
+    "lens_error": 0.00755
+   },
+   "Tracker": {
+    "travel_m": 0.30285,
+    "peak_step_m": 0.002391,
+    "source_frames": 167,
+    "minimum_nonzero_step": 0.0002566,
+    "position_error": 0.001343,
+    "lens_error": 0.00326
+   },
+   "Gallery": {
+    "travel_m": 3.21222,
+    "peak_step_m": 0.017994,
+    "source_frames": 213,
+    "minimum_nonzero_step": 0.0024303,
+    "position_error": 0.008364,
+    "lens_error": 0.00684
+   },
+   "Tenor": {
+    "travel_m": 0.65501,
+    "peak_step_m": 0.00325,
+    "source_frames": 260,
+    "minimum_nonzero_step": 0.0002908,
+    "position_error": 0.001048,
+    "lens_error": 0.00724
+   },
+   "BassManual": {
+    "travel_m": 0.35877,
+    "peak_step_m": 0.002525,
+    "source_frames": 164,
+    "minimum_nonzero_step": 0.0003595,
+    "position_error": 0.001273,
+    "lens_error": 0.01264
+   },
+   "Campana": {
+    "travel_m": 7.87689,
+    "peak_step_m": 0.044098,
+    "source_frames": 215,
+    "minimum_nonzero_step": 0.007895,
+    "position_error": 0.012581,
+    "lens_error": 0.01223
+   },
+   "PedalEntry": {
+    "travel_m": 0.40806,
+    "peak_step_m": 0.003127,
+    "source_frames": 161,
+    "minimum_nonzero_step": 0.0003568,
+    "position_error": 0.001255,
+    "lens_error": 0.0095
+   },
+   "Cantoris": {
+    "travel_m": 0.89172,
+    "peak_step_m": 0.00709,
+    "source_frames": 151,
+    "minimum_nonzero_step": 0.0009515,
+    "position_error": 0.00347,
+    "lens_error": 0.01085
+   },
+   "Heel": {
+    "travel_m": 0.34047,
+    "peak_step_m": 0.002304,
+    "source_frames": 166,
+    "minimum_nonzero_step": 0.0003573,
+    "position_error": 0.001267,
+    "lens_error": 0.01268
+   },
+   "Nave": {
+    "travel_m": 4.43539,
+    "peak_step_m": 0.025187,
+    "source_frames": 213,
+    "minimum_nonzero_step": 0.0035589,
+    "position_error": 0.011909,
+    "lens_error": 0.00899
+   },
+   "Counter": {
+    "travel_m": 0.28245,
+    "peak_step_m": 0.001565,
+    "source_frames": 208,
+    "minimum_nonzero_step": 0.0002616,
+    "position_error": 0.000934,
+    "lens_error": 0.00528
+   },
+   "Decani": {
+    "travel_m": 1.67306,
+    "peak_step_m": 0.010538,
+    "source_frames": 217,
+    "minimum_nonzero_step": 0.0007549,
+    "position_error": 0.006275,
+    "lens_error": 0.0115
+   },
+   "Glass": {
+    "travel_m": 2.966,
+    "peak_step_m": 0.022093,
+    "source_frames": 166,
+    "minimum_nonzero_step": 0.0024723,
+    "position_error": 0.008866,
+    "lens_error": 0.01802
+   },
+   "Books": {
+    "travel_m": 0.41583,
+    "peak_step_m": 0.003366,
+    "source_frames": 153,
+    "minimum_nonzero_step": 0.0003839,
+    "position_error": 0.001362,
+    "lens_error": 0.00109
+   },
+   "Sequence": {
+    "travel_m": 0.25502,
+    "peak_step_m": 0.001595,
+    "source_frames": 220,
+    "minimum_nonzero_step": 0.0001097,
+    "position_error": 0.000462,
+    "lens_error": 0.01142
+   },
+   "Apses": {
+    "travel_m": 10.29224,
+    "peak_step_m": 0.056278,
+    "source_frames": 217,
+    "minimum_nonzero_step": 0.0112811,
+    "position_error": 0.019061,
+    "lens_error": 0.00033
+   },
+   "Ripple": {
+    "travel_m": 0.38786,
+    "peak_step_m": 0.003048,
+    "source_frames": 162,
+    "minimum_nonzero_step": 0.0003431,
+    "position_error": 0.001529,
+    "lens_error": 0.0113
+   },
+   "Votive": {
+    "travel_m": 1.09821,
+    "peak_step_m": 0.007993,
+    "source_frames": 165,
+    "minimum_nonzero_step": 0.0010923,
+    "position_error": 0.003621,
+    "lens_error": 0.01745
+   },
+   "Sanctuary": {
+    "travel_m": 3.91628,
+    "peak_step_m": 0.022886,
+    "source_frames": 204,
+    "minimum_nonzero_step": 0.0030468,
+    "position_error": 0.011031,
+    "lens_error": 0.00501
+   },
+   "Pickup": {
+    "travel_m": 0.25138,
+    "peak_step_m": 0.002954,
+    "source_frames": 101,
+    "minimum_nonzero_step": 0.0004614,
+    "position_error": 0.001579,
+    "lens_error": 0.0421
+   },
+   "Triptych": {
+    "travel_m": 0.97755,
+    "peak_step_m": 0.008309,
+    "source_frames": 158,
+    "minimum_nonzero_step": 0.0013472,
+    "position_error": 0.004796,
+    "lens_error": 0.01102
+   },
+   "Fifth": {
+    "travel_m": 0.39667,
+    "peak_step_m": 0.003263,
+    "source_frames": 151,
+    "minimum_nonzero_step": 0.0003505,
+    "position_error": 0.001643,
+    "lens_error": 0.00133
+   },
+   "Trill": {
+    "travel_m": 0.37933,
+    "peak_step_m": 0.002961,
+    "source_frames": 166,
+    "minimum_nonzero_step": 0.0002583,
+    "position_error": 0.000908,
+    "lens_error": 0.0242
+   },
+   "OrganCrown": {
+    "travel_m": 2.16932,
+    "peak_step_m": 0.016377,
+    "source_frames": 162,
+    "minimum_nonzero_step": 0.0022462,
+    "position_error": 0.009114,
+    "lens_error": 0.01245
+   },
+   "Lantern": {
+    "travel_m": 1.65647,
+    "peak_step_m": 0.013269,
+    "source_frames": 156,
+    "minimum_nonzero_step": 0.0015028,
+    "position_error": 0.007472,
+    "lens_error": 0.00767
+   },
+   "Return": {
+    "travel_m": 0.37139,
+    "peak_step_m": 0.003414,
+    "source_frames": 152,
+    "minimum_nonzero_step": 0.000207,
+    "position_error": 0.000798,
+    "lens_error": 0.01975
+   },
+   "Leap": {
+    "travel_m": 0.97132,
+    "peak_step_m": 0.005824,
+    "source_frames": 206,
+    "minimum_nonzero_step": 0.0009313,
+    "position_error": 0.00335,
+    "lens_error": 0.0053
+   },
+   "Ostinato": {
+    "travel_m": 0.3963,
+    "peak_step_m": 0.003267,
+    "source_frames": 154,
+    "minimum_nonzero_step": 0.0003193,
+    "position_error": 0.001117,
+    "lens_error": 0.00985
+   },
+   "Run": {
+    "travel_m": 0.31265,
+    "peak_step_m": 0.002269,
+    "source_frames": 170,
+    "minimum_nonzero_step": 0.0002735,
+    "position_error": 0.000962,
+    "lens_error": 0.00448
+   },
+   "Occulus": {
+    "travel_m": 4.70477,
+    "peak_step_m": 0.025611,
+    "source_frames": 218,
+    "minimum_nonzero_step": 0.0050264,
+    "position_error": 0.008002,
+    "lens_error": 0.00258
+   },
+   "Crossing": {
+    "travel_m": 0.47136,
+    "peak_step_m": 0.002593,
+    "source_frames": 218,
+    "minimum_nonzero_step": 0.0003241,
+    "position_error": 0.001158,
+    "lens_error": 0.00139
+   },
+   "Procession": {
+    "travel_m": 5.41759,
+    "peak_step_m": 0.030105,
+    "source_frames": 215,
+    "minimum_nonzero_step": 0.0048079,
+    "position_error": 0.016569,
+    "lens_error": 0.00108
+   },
+   "Stretto": {
+    "travel_m": 0.57936,
+    "peak_step_m": 0.003077,
+    "source_frames": 252,
+    "minimum_nonzero_step": 0.0002276,
+    "position_error": 0.001394,
+    "lens_error": 0.0157
+   },
+   "Tutti": {
+    "travel_m": 0.90705,
+    "peak_step_m": 0.006961,
+    "source_frames": 158,
+    "minimum_nonzero_step": 0.0008613,
+    "position_error": 0.003051,
+    "lens_error": 0.00876
+   },
+   "PedalCoda": {
+    "travel_m": 0.3273,
+    "peak_step_m": 0.002435,
+    "source_frames": 157,
+    "minimum_nonzero_step": 0.0003226,
+    "position_error": 0.001292,
+    "lens_error": 0.00654
+   },
+   "Cadence": {
+    "travel_m": 1.08371,
+    "peak_step_m": 0.006639,
+    "source_frames": 207,
+    "minimum_nonzero_step": 0.000795,
+    "position_error": 0.002782,
+    "lens_error": 0.00675
+   },
+   "Ascension": {
+    "travel_m": 74.33347,
+    "peak_step_m": 0.435887,
+    "source_frames": 327,
+    "minimum_nonzero_step": 6.47e-05,
+    "position_error": 0.000192,
+    "lens_error": 1e-05
+   }
+  }
+ }
+}

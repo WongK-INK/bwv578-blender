@@ -1,0 +1,33 @@
+GrandOrgue 自带管风琴采样与试听工程
+
+来源
+GrandOrgue 3.17.3-1 Windows x86_64 免安装发行版。原始 ZIP 已按 GitHub 发布页的 SHA-256 校验。
+https://github.com/GrandOrgue/grandorgue/releases/tag/3.17.3-1
+https://github.com/GrandOrgue/grandorgue/releases/download/3.17.3-1/grandorgue-3.17.3-1.windows.x86_64.zip
+SHA-256  d9332eb3435f71ad3dc8e4c4ab1b999f63886771f08e4097bfb330f1cd6814de
+程序入口为 bin\GrandOrgue.exe。软件的授权与自带采样的许可选项请分别查看。
+原始采样包位于 share\GrandOrgue\packages\demo-4232D4C616E4B99145537F02B34D342D4E3E3808.orgue。
+原始采样定义和许可声明也已保存在 pipes\demo.organ.txt 文件开头。
+
+采样来源与署名
+GrandOrgue demo sampleset V1，GrandOrgue contributors 制作，Lars Palo 录制。
+© 2006 Milan Digital Audio LLC
+© 2009–2015 GrandOrgue contributors
+原始采样包提供 GPL v2 或更高版本、CC BY-SA 2.5 瑞典版两种许可选项。
+https://creativecommons.org/licenses/by-sa/2.5/se/
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+预览处理方式
+本项目采用 GrandOrgue 官方随附的单管录音。unpack_samples.py 将音管从 WavPack 无损解码为 44.1 kHz 立体声 PCM，保留调音、循环点和释音点。
+render_organ.py 按触键事件离线移调、混合音栓，并叠加短混响及收尾淡出。主键盘以 Montre 8′ 为主，叠加八度、Octavin 2′ 等亮色音栓。脚键以 Bourdon 与 Montre 模拟 16′ 和 8′ 的合奏。
+最终文件为 48 kHz 立体声 WAV。这是使用 GrandOrgue Demo V1 采样的自定义离线渲染，未启动 GrandOrgue 图形界面录制。
+
+发布提示
+采样包提供的 CC BY-SA 2.5 SE 允许改编和商用。按此许可公开分享含采样的改编成果时，要保留署名、版权声明和许可链接，说明所作改动，并按相同许可分享改编成果，不得增加限制。
+将录音与视频同步可能构成对录音的改编。若依赖此许可发布，建议在视频简介中对含采样的视听改编整体采用相同授权，并检查发布平台的条款。后续若希望保留视频独占权，先确认采样方有另外授权或换用明确允许该发布方式的音源。
+这份说明不代表已将视频发布或替创作者决定授权方式。
+
+可供发布时参考的署名文字
+音管采样来自 GrandOrgue demo sampleset V1，Lars Palo 录制，© 2006 Milan Digital Audio LLC、© 2009–2015 GrandOrgue contributors。已移调、重组音栓、加入混响并与动画同步。采样来源及许可见下方链接。
+https://github.com/GrandOrgue/grandorgue/releases/tag/3.17.3-1
+https://creativecommons.org/licenses/by-sa/2.5/se/

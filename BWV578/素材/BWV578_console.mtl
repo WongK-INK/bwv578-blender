@@ -1,0 +1,30 @@
+newmtl Walnut
+Kd 0.403922 0.223529 0.129412
+
+newmtl Panel
+Kd 0.513725 0.298039 0.172549
+
+newmtl Edge
+Kd 0.235294 0.129412 0.098039
+
+newmtl Inlay
+Kd 0.141176 0.105882 0.098039
+
+newmtl Brass
+Kd 0.776471 0.584314 0.305882
+
+newmtl Ivory
+Kd 1.000000 0.956863 0.850980
+
+newmtl Ebony
+Kd 0.125490 0.117647 0.129412
+
+newmtl Felt
+Kd 0.533333 0.137255 0.188235
+
+newmtl Oak
+Kd 0.749020 0.537255 0.317647
+
+newmtl PedalDark
+Kd 0.266667 0.180392 0.137255
+

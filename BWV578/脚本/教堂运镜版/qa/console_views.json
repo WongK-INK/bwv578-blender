@@ -1,0 +1,274 @@
+{
+ "1": {
+  "frames": 229,
+  "total": 192,
+  "seen": 192,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "2": {
+  "frames": 162,
+  "total": 157,
+  "seen": 157,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "4": {
+  "frames": 204,
+  "total": 410,
+  "seen": 410,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "7": {
+  "frames": 260,
+  "total": 569,
+  "seen": 569,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "8": {
+  "frames": 164,
+  "total": 384,
+  "seen": 384,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "10": {
+  "frames": 161,
+  "total": 151,
+  "seen": 151,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "11": {
+  "frames": 151,
+  "total": 442,
+  "seen": 442,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "12": {
+  "frames": 166,
+  "total": 164,
+  "seen": 155,
+  "obstructions": [],
+  "offscreen": [
+   [
+    2185,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2186,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2187,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2188,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2189,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2190,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2191,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2192,
+    [
+     "Pedal",
+     38
+    ]
+   ],
+   [
+    2193,
+    [
+     "Pedal",
+     38
+    ]
+   ]
+  ],
+  "partial_hits": {}
+ },
+ "14": {
+  "frames": 208,
+  "total": 512,
+  "seen": 512,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "15": {
+  "frames": 217,
+  "total": 568,
+  "seen": 568,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "17": {
+  "frames": 153,
+  "total": 314,
+  "seen": 314,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "18": {
+  "frames": 220,
+  "total": 176,
+  "seen": 176,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "20": {
+  "frames": 162,
+  "total": 487,
+  "seen": 487,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "23": {
+  "frames": 101,
+  "total": 191,
+  "seen": 191,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "24": {
+  "frames": 158,
+  "total": 491,
+  "seen": 491,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "25": {
+  "frames": 151,
+  "total": 150,
+  "seen": 150,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "26": {
+  "frames": 166,
+  "total": 352,
+  "seen": 352,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "29": {
+  "frames": 152,
+  "total": 410,
+  "seen": 410,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "30": {
+  "frames": 206,
+  "total": 665,
+  "seen": 665,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "31": {
+  "frames": 154,
+  "total": 160,
+  "seen": 160,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "32": {
+  "frames": 170,
+  "total": 176,
+  "seen": 176,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "34": {
+  "frames": 218,
+  "total": 550,
+  "seen": 550,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "36": {
+  "frames": 252,
+  "total": 754,
+  "seen": 754,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "37": {
+  "frames": 158,
+  "total": 569,
+  "seen": 569,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "38": {
+  "frames": 157,
+  "total": 153,
+  "seen": 153,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ },
+ "39": {
+  "frames": 207,
+  "total": 755,
+  "seen": 755,
+  "obstructions": [],
+  "offscreen": [],
+  "partial_hits": {}
+ }
+}
