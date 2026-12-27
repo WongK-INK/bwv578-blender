@@ -27,3 +27,18 @@ organ_motion/*/temp/
 *.m4a
 *.zip
 *.log
+
+# Generated stills, working copies and retrieved third-party assets
+BWV578/素材/教堂版_v2/**/*.png
+BWV578/素材/教堂完整版/church/
+BWV578/音源/GrandOrgue/share/
+organ_motion/**/*.png
+organ_motion/**/*.jpg
+organ_motion/**/*.pdf
+organ_motion/*/delivery.json
+organ_motion/*/qa/
+organ_motion/realhand_test/*.mhw
+organ_motion/realhand_test/*.mhskel
+organ_motion/realhand_test/*.obj
+organ_motion/skintest/*.mhmat
+.restore-*
